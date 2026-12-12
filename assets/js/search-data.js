@@ -23,12 +23,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Currently, I am working on extracting substances and protocols from free text fields using NLP methods.",
+        },{id: "nav-projects",
+          title: "projects",
+          description: "Selected software and data projects I work on.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/repositories/";
+            window.location.href = "/projects/";
           },
         },{id: "nav-cv",
           title: "cv",
