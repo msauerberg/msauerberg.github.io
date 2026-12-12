@@ -26,4 +26,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hi there! I am a post-doc researcher/data scientist currently working at the cancer registry in Hamburg.
+I am a data scientist currently working at the cancer registry in Hamburg.
+
+I studied Demography and hold a PhD in Social and Economic Sciences from the WU (Vienna University of Economics and Business). For several years, my work focused on statistical and mathematical analyses of health and mortality data. Today, I work on data engineering and developing data-driven tools. My work includes integrating cancer registry data, building data pipelines and developing tools for reporting/analyzing cancer registry data. I am also enthusiastic about AI and how it can support work with health data.
